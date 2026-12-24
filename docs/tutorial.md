@@ -1,6 +1,6 @@
 # Tutorial completo — Miranda Builders
 
-Por **Allan Miranda (Mirandadeveloper)**, Magé, RJ, Brasil. Versão **0.1.1**.
+Por **Allan Miranda (Mirandadeveloper)**, Magé, RJ, Brasil. Versão **0.1.2**.
 
 ## O que é
 
