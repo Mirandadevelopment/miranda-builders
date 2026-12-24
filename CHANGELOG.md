@@ -4,6 +4,14 @@ All notable changes follow Keep a Changelog and Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-24
+### Added
+- Full step-by-step tutorial in Portuguese at `docs/tutorial.md`: Windows
+  installation, Smart App Control unblock steps, project workflow from idea
+  to release, CLI examples, data location, honest limits and FAQ.
+- README expanded with who it is for, how it works and FAQ, linking to the
+  tutorial.
+
 ## [0.1.0] - 2026-12-24
 ### Added
 - Local AI project studio with templates, PRD generation and prompt-pack export.
