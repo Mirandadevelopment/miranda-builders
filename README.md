@@ -1,4 +1,4 @@
-# Miranda Builders v0.1.1
+# Miranda Builders v0.1.2
 
 Professional local studio for building software with AI, by **Allan Miranda (Mirandadeveloper)**, Magé, RJ.
 
