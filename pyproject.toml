@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miranda-builders"
+dynamic = ["version"]
+description = "Local professional studio for building software with AI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Allan Miranda (Mirandadeveloper)"}]
+
+[tool.setuptools.dynamic]
+version = {attr = "miranda_builders.__version__"}
+
+[tool.setuptools]
+packages = ["miranda_builders"]
